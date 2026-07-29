@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bharat Darshan - Explore Incredible India</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#home" class="logo">
+        <i class="fas fa-om"></i> Bharat<span>Darshan</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#packages" class="btn-nav">Book Now</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO BANNER ===== -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Explore <span>Incredible India</span></h1>
+      <p>From the snow-capped Himalayas to the sun-kissed beaches of Goa, from the deserts of Rajasthan to the backwaters of Kerala — discover the magic of India with Bharat Darshan.</p>
+      <div class="hero-buttons">
+        <a href="#destinations" class="btn btn-primary"><i class="fas fa-search-location"></i> Explore Now</a>
+        <a href="#contact" class="btn btn-secondary"><i class="fas fa-headset"></i> Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SEARCH BAR ===== -->
+  <section class="search-section">
+    <div class="container">
+      <div class="search-bar">
+        <div class="search-group">
+          <label for="destination"><i class="fas fa-map-marker-alt"></i> Destination</label>
+          <input type="text" id="destination" placeholder="e.g. Goa, Kerala, Manali..." />
+        </div>
+        <div class="search-group">
+          <label for="date"><i class="fas fa-calendar-alt"></i> Date</label>
+          <input type="date" id="date" />
+        </div>
+        <div class="search-group">
+          <label for="travelers"><i class="fas fa-users"></i> Travelers</label>
+          <select id="travelers">
+            <option value="1">1 Person</option>
+            <option value="2">2 People</option>
+            <option value="3">3 People</option>
+            <option value="4">4 People</option>
+            <option value="5">5+ People</option>
+          </select>
+        </div>
+        <button type="submit" class="search-btn"><i class="fas fa-search"></i> Search</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== POPULAR DESTINATIONS ===== -->
+  <section class="destinations section" id="destinations">
+    <div class="container">
+      <h2 class="section-title fade-in">Popular Destinations in India</h2>
+      <p class="section-subtitle fade-in">Hand-picked Indian destinations loved by travelers worldwide</p>
+      <div class="destinations-grid">
+
+        <!-- Destination Card 1 - Goa -->
+        <div class="destination-card fade-in">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Goa, India" />
+            <span class="price-tag">₹15,999</span>
+            <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+          </div>
+          <div class="card-body">
+            <h3>Goa</h3>
+            <p class="location"><i class="fas fa-map-pin"></i> West Coast, India</p>
+            <p>Stunning beaches, Portuguese heritage, water sports, and vibrant nightlife. India's ultimate beach paradise.</p>
+            <div class="card-footer">
+              <span class="days"><i class="far fa-clock"></i> 5 Days Tour</span>
+              <button class="btn-small">Explore <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Destination Card 2 - Kerala -->
+        <div class="destination-card fade-in">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Kerala, India" />
+            <span class="price-tag">₹18,999</span>
+            <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+          </div>
+          <div class="card-body">
+            <h3>Kerala</h3>
+            <p class="location"><i class="fas fa-map-pin"></i> God's Own Country</p>
+            <p>Serene backwaters, lush hill stations, Ayurvedic retreats, and houseboat cruises through palm-fringed canals.</p>
+            <div class="card-footer">
+              <span class="days"><i class="far fa-clock"></i> 6 Days Tour</span>
+              <button class="btn-small">Explore <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Destination Card 3 - Rajasthan -->
+        <div class="destination-card fade-in">
+          <div class="card-img">
+            <img src="https://i.pinimg.com/originals/7c/f9/a4/7cf9a4e798828e604ba5bc7f3ef2bec4.jpg" alt="Rajasthan, India" />
+            <span class="price-tag">₹21,999</span>
+            <span class="rating"><i class="fas fa-star"></i> 4.7</span>
+          </div>
+          <div class="card-body">
+            <h3>Rajasthan</h3>
+            <p class="location"><i class="fas fa-map-pin"></i> Land of Kings</p>
+            <p>Majestic forts, royal palaces, vibrant bazaars, and the golden Thar Desert. Experience India's royal heritage.</p>
+            <div class="card-footer">
+              <span class="days"><i class="far fa-clock"></i> 7 Days Tour</span>
+              <button class="btn-small">Explore <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Destination Card 4 - Agra / Taj Mahal -->
+        <div class="destination-card fade-in">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Agra, India" />
+            <span class="price-tag">₹12,999</span>
+            <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+          </div>
+          <div class="card-body">
+            <h3>Agra — Taj Mahal</h3>
+            <p class="location"><i class="fas fa-map-pin"></i> Uttar Pradesh, India</p>
+            <p>Home to the iconic Taj Mahal, one of the Seven Wonders of the World. A timeless symbol of love and Mughal architecture.</p>
+            <div class="card-footer">
+              <span class="days"><i class="far fa-clock"></i> 3 Days Tour</span>
+              <button class="btn-small">Explore <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Destination Card 5 - Himachal Pradesh -->
+        <div class="destination-card fade-in">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Himachal, India" />
+            <span class="price-tag">₹16,999</span>
+            <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+          </div>
+          <div class="card-body">
+            <h3>Himachal Pradesh</h3>
+            <p class="location"><i class="fas fa-map-pin"></i> Himalayas, North India</p>
+            <p>Snow-capped peaks, pine forests, apple orchards, and adventure sports. Manali, Shimla, and Dharamshala await.</p>
+            <div class="card-footer">
+              <span class="days"><i class="far fa-clock"></i> 6 Days Tour</span>
+              <button class="btn-small">Explore <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Destination Card 6 - Ladakh -->
+        <div class="destination-card fade-in">
+          <div class="card-img">
+            <img src="https://media2.thrillophilia.com/images/photos/000/013/736/original/1626253725_shutterstock_1840637584.jpeg?gravity=center&width=518&height=490&crop=fill&quality=auto&fetch_format=auto&flags=strip_profile&format=jpg&sign_url=true" alt="Ladakh, India" />
+            <span class="price-tag">₹24,999</span>
+            <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+          </div>
+          <div class="card-body">
+            <h3>Leh-Ladakh</h3>
+            <p class="location"><i class="fas fa-map-pin"></i> Jammu & Kashmir, India</p>
+            <p>Breathtaking landscapes, high mountain passes, Buddhist monasteries, and the stunning Pangong Lake.</p>
+            <div class="card-footer">
+              <span class="days"><i class="far fa-clock"></i> 8 Days Tour</span>
+              <button class="btn-small">Explore <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRAVEL PACKAGES ===== -->
+  <section class="packages section" id="packages">
+    <div class="container">
+      <h2 class="section-title fade-in">India Tour Packages</h2>
+      <p class="section-subtitle fade-in">Choose the perfect package for your Indian adventure</p>
+      <div class="packages-grid">
+
+        <!-- Package 1 -->
+        <div class="package-card fade-in">
+          <div class="package-icon">
+            <i class="fas fa-backpack"></i>
+          </div>
+          <h3>Budget Explorer</h3>
+          <div class="package-price">₹7,999 <span>/ person</span></div>
+          <p class="package-duration">3 Days, 2 Nights</p>
+          <ul class="package-features">
+            <li><i class="fas fa-check"></i> Hotel Stay (3-star)</li>
+            <li><i class="fas fa-check"></i> Daily Breakfast</li>
+            <li><i class="fas fa-check"></i> Airport Transfers</li>
+            <li><i class="fas fa-check"></i> Local Guide</li>
+            <li><i class="fas fa-times"></i> Flight Tickets</li>
+            <li><i class="fas fa-times"></i> All Meals</li>
+            <li><i class="fas fa-times"></i> Adventure Activities</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Book Now</a>
+        </div>
+
+        <!-- Package 2 (Featured) -->
+        <div class="package-card featured fade-in">
+          <div class="package-badge">Most Popular</div>
+          <div class="package-icon">
+            <i class="fas fa-suitcase-rolling"></i>
+          </div>
+          <h3>Heritage Seeker</h3>
+          <div class="package-price">₹19,999 <span>/ person</span></div>
+          <p class="package-duration">7 Days, 6 Nights</p>
+          <ul class="package-features">
+            <li><i class="fas fa-check"></i> Hotel Stay (4-star)</li>
+            <li><i class="fas fa-check"></i> All Meals Included</li>
+            <li><i class="fas fa-check"></i> Airport Transfers</li>
+            <li><i class="fas fa-check"></i> Expert Tour Guide</li>
+            <li><i class="fas fa-check"></i> Return Flights</li>
+            <li><i class="fas fa-check"></i> Heritage Walk & Safari</li>
+            <li><i class="fas fa-times"></i> Premium Lounge Access</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Book Now</a>
+        </div>
+
+        <!-- Package 3 -->
+        <div class="package-card fade-in">
+          <div class="package-icon">
+            <i class="fas fa-crown"></i>
+          </div>
+          <h3>Royal Maharaja</h3>
+          <div class="package-price">₹49,999 <span>/ person</span></div>
+          <p class="package-duration">10 Days, 9 Nights</p>
+          <ul class="package-features">
+            <li><i class="fas fa-check"></i> Palace Stay (5-star)</li>
+            <li><i class="fas fa-check"></i> Premium All Meals</li>
+            <li><i class="fas fa-check"></i> Private Transfers</li>
+            <li><i class="fas fa-check"></i> Personal Concierge</li>
+            <li><i class="fas fa-check"></i> Business Class Flights</li>
+            <li><i class="fas fa-check"></i> All Activities Included</li>
+            <li><i class="fas fa-check"></i> Spa & Heritage Tours</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Book Now</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED OFFERS ===== -->
+  <section class="offers section" id="offers">
+    <div class="container">
+      <h2 class="section-title fade-in">Special India Offers</h2>
+      <p class="section-subtitle fade-in">Limited-time deals to explore Incredible India on a budget</p>
+      <div class="offers-grid">
+
+        <div class="offer-card fade-in">
+          <div class="offer-discount">40% OFF</div>
+          <h3>Early Bird Monsoon</h3>
+          <p>Book your Kerala or Goa trip 2 months in advance and enjoy exclusive discounts on houseboat stays and beach resorts.</p>
+          <span class="offer-valid"><i class="fas fa-clock"></i> Valid until August 31, 2025</span>
+        </div>
+
+        <div class="offer-card fade-in">
+          <div class="offer-discount">25% OFF</div>
+          <h3>Group Pilgrimage</h3>
+          <p>Travel with 5+ devotees? Get special group discounts on Char Dham Yatra, Rishikesh, Varanasi, and other spiritual destinations.</p>
+          <span class="offer-valid"><i class="fas fa-clock"></i> Valid for groups of 5+</span>
+        </div>
+
+        <div class="offer-card fade-in">
+          <div class="offer-discount">50% OFF</div>
+          <h3>Honeymoon Special</h3>
+          <p>Celebrate your love with romantic getaways to Kashmir, Udaipur, Goa, or Andaman. Includes candlelight dinners, spa, and more.</p>
+          <span class="offer-valid"><i class="fas fa-clock"></i> Valid with marriage certificate</span>
+        </div>
+
+        <div class="offer-card fade-in">
+          <div class="offer-discount">30% OFF</div>
+          <h3>Last Minute Himalayan Trek</h3>
+          <p>Spontaneous traveler? Grab last-minute deals on Manali, Leh-Ladakh, and Dharamshala treks with instant confirmation.</p>
+          <span class="offer-valid"><i class="fas fa-clock"></i> Book within 7 days of travel</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== IMAGE GALLERY ===== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <h2 class="section-title fade-in">Incredible India Gallery</h2>
+      <p class="section-subtitle fade-in">Breathtaking moments captured across the length and breadth of India</p>
+      <div class="gallery-grid">
+
+        <div class="gallery-item fade-in">
+          <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Taj Mahal, Agra" />
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+
+        <div class="gallery-item fade-in">
+          <img src="https://media.istockphoto.com/id/2171879655/photo/houseboat-in-alappuzha-backwaters-kerala.jpg?s=612x612&w=0&k=20&c=ji-HnDPk23iZAjlV_5hSxZBaSLt7KROWtp0OsUgPUgk=" alt="Kerala Backwaters" />
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+
+        <div class="gallery-item fade-in">
+          <img src="https://media.gettyimages.com/id/450207051/photo/himalaya-landscape-gokyo-ri-sagarmatha-national.jpg?s=612x612&w=0&k=20&c=iRXo_CwTXE_tuG91JdWi6jC4umJAHnqsyZfLyrmeXxc=" alt="Himalayan Mountains" />
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+
+        <div class="gallery-item fade-in">
+          <img src="https://media.istockphoto.com/id/1027216080/photo/hawa-mahal-palace-of-the-winds-jaipur-rajasthan.jpg?s=612x612&w=0&k=20&c=KrPAx2DsH8COKUK-cMKIzZfe987iuCpxoVQUNiHktkU=" alt="Jaipur Hawa Mahal" />
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+
+        <div class="gallery-item fade-in">
+          <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Goa Beach" />
+          <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CUSTOMER REVIEWS ===== -->
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <h2 class="section-title fade-in">What Our Travelers Say</h2>
+      <p class="section-subtitle fade-in">Real reviews from travelers who explored India with us</p>
+      <div class="reviews-slider fade-in">
+
+        <div class="review-card active">
+          <div class="review-avatar">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Priya Sharma" />
+          </div>
+          <div class="review-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <blockquote>"The Kerala backwaters tour was absolutely magical! The houseboat experience, the delicious Kerala cuisine, and the sunset over the palm-fringed canals — everything was perfect. Bharat Darshan made our honeymoon unforgettable!"</blockquote>
+          <h4>Priya Sharma</h4>
+          <span class="review-location">🇮🇳 Kerala, India</span>
+        </div>
+
+        <div class="review-card">
+          <div class="review-avatar">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Arun Kumar" />
+          </div>
+          <div class="review-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <blockquote>"Rajasthan was a dream come true! The Amer Fort, the Hawa Mahal, and the desert safari in Jaisalmer were highlights. Our guide Deepak was incredibly knowledgeable. The Heritage Seeker package is worth every rupee!"</blockquote>
+          <h4>Arun Kumar</h4>
+          <span class="review-location">🇮🇳 Rajasthan, India</span>
+        </div>
+
+        <div class="review-card">
+          <div class="review-avatar">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Ananya Patel" />
+          </div>
+          <div class="review-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <blockquote>"Leh-Ladakh is simply breathtaking! The Pangong Lake, Khardung La Pass, and the Buddhist monasteries — every moment felt like a postcard. Bharat Darshan organized everything perfectly, even at such high altitudes!"</blockquote>
+          <h4>Ananya Patel</h4>
+          <span class="review-location">🇮🇳 Ladakh, India</span>
+        </div>
+
+        <div class="review-card">
+          <div class="review-avatar">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Vikram Singh" />
+          </div>
+          <div class="review-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <blockquote>"Goa was pure bliss! Beautiful beaches, amazing seafood, and the nightlife was incredible. The Budget Explorer package was perfect for my solo trip. Already planning my next trip with Bharat Darshan!"</blockquote>
+          <h4>Vikram Singh</h4>
+          <span class="review-location">🇮🇳 Goa, India</span>
+        </div>
+
+        <div class="review-controls">
+          <button class="prev-review"><i class="fas fa-chevron-left"></i></button>
+          <button class="next-review"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+        <div class="review-dots">
+          <span class="active"></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT US ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text fade-in">
+          <h2>Why Choose <span>Bharat Darshan?</span></h2>
+          <p>With over 15 years of experience in Indian tourism, Bharat Darshan has been at the forefront of showcasing India's rich heritage, diverse culture, and stunning landscapes to travelers from around the world.</p>
+          <p>Our team of passionate travel experts handpicks every Indian destination, curates every itinerary, and ensures every journey exceeds expectations. From the snow-capped Himalayas to the sun-kissed beaches of Goa, from spiritual Varanasi to royal Rajasthan — we cover it all.</p>
+          <p>We take pride in our commitment to sustainable tourism, supporting local communities, preserving India's cultural heritage, and providing personalized service that makes every traveler feel like family.</p>
+          <div class="about-stats">
+            <div class="about-stat">
+              <span class="stat-number" data-target="50000">0</span>
+              <span class="stat-label">Happy Travelers</span>
+            </div>
+            <div class="about-stat">
+              <span class="stat-number" data-target="200">0</span>
+              <span class="stat-label">Indian Destinations</span>
+            </div>
+            <div class="about-stat">
+              <span class="stat-number" data-target="15">0</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-image fade-in">
+          <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Taj Mahal - About Bharat Darshan" />
+          <div class="about-experience">
+            <i class="fas fa-medal"></i> 15+ Years Serving India
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT FORM ===== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <h2 class="section-title fade-in">Get In Touch</h2>
+      <p class="section-subtitle fade-in">Have a question or ready to book your Incredible India journey? We'd love to hear from you!</p>
+      <div class="contact-wrapper">
+
+        <div class="contact-info fade-in">
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Visit Our Office</h4>
+              <p>42, Heritage Tower, Connaught Place<br />New Delhi - 110001, India</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <h4>Call Us</h4>
+              <p>+91 11 2345 6789<br />+91 98765 43210</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email Us</h4>
+              <p>info@bharatdarshan.in<br />support@bharatdarshan.in</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Working Hours</h4>
+              <p>Monday - Saturday: 9:30 AM - 7:00 PM<br />Sunday: 10:00 AM - 4:00 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form fade-in">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" placeholder="Rahul Verma" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="rahul@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject">
+              <option value="">Select a subject</option>
+              <option value="booking">Booking Inquiry</option>
+              <option value="package">Package Information</option>
+              <option value="custom">Custom Itinerary</option>
+              <option value="complaint">Feedback / Complaint</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Tell us about your travel plans across India or ask any questions..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send Message</button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-col">
+          <h3><i class="fas fa-om" style="color: var(--primary);"></i> Bharat Darshan</h3>
+          <p>Your trusted India travel companion since 2010. We create unforgettable travel experiences across Incredible India. Let's explore the magic of India together!</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="#destinations"><i class="fas fa-chevron-right"></i> Destinations</a></li>
+            <li><a href="#packages"><i class="fas fa-chevron-right"></i> Packages</a></li>
+            <li><a href="#offers"><i class="fas fa-chevron-right"></i> Offers</a></li>
+            <li><a href="#gallery"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+            <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Top Destinations</h3>
+          <ul>
+            <li><a href="#destinations"><i class="fas fa-chevron-right"></i> Goa</a></li>
+            <li><a href="#destinations"><i class="fas fa-chevron-right"></i> Kerala</a></li>
+            <li><a href="#destinations"><i class="fas fa-chevron-right"></i> Rajasthan</a></li>
+            <li><a href="#destinations"><i class="fas fa-chevron-right"></i> Agra - Taj Mahal</a></li>
+            <li><a href="#destinations"><i class="fas fa-chevron-right"></i> Himachal Pradesh</a></li>
+            <li><a href="#destinations"><i class="fas fa-chevron-right"></i> Leh-Ladakh</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Support</h3>
+          <ul>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Terms & Conditions</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Cancellation Policy</a></li>
+            <li><a href="#contact"><i class="fas fa-chevron-right"></i> 24/7 Support</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Bharat Darshan Travels. All rights reserved. | Made with <i class="fas fa-heart" style="color: var(--primary);"></i> for Incredible India</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== SCROLL TO TOP BUTTON ===== -->
+  <button class="scroll-top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
+
