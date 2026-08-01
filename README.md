@@ -40,12 +40,6 @@ bharat-darshan/
 - **Font Awesome 6** (via CDN) — icons
 - Images sourced from Unsplash, iStock, Getty Images, Thrillophilia (external hotlinks — see note below)
 
-## Screenshots
-
-| Hero Section | Search Bar | Popular Destinations |
-|---|---|---|
-| ![Hero section](screenshots/hero-section.jpg) | ![Search bar](screenshots/search-bar.jpg) | ![Destinations section](screenshots/destinations-section.jpg) |
-
 ## Getting Started
 
 No build step is required — this is a static site.
